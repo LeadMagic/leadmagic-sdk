@@ -10,18 +10,18 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@vercel/connect": "2.9.6",
-    "@vercel/queue": "0.11.0",
+    "@vercel/connect": "2.9.8",
+    "@vercel/queue": "0.11.1",
     "leadmagic": "workspace:*",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "server-only": "0.0.1"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   }
 }
